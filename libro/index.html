@@ -17,12 +17,39 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.back-to-top{transition:none}}
   @media(min-width:761px){.quote{transform:translateY(35px)}}
   #purchase-copy{font-size:18px;}
+@media (max-width:760px){
+  .top .wrap{
+    display:grid;
+    grid-template-columns:1fr auto;
+    gap:10px;
+  }
+  .top nav{
+    grid-column:1 / -1;
+    display:flex;
+    justify-content:space-between;
+    gap:6px;
+  }
+  .top nav a{
+    margin:0;
+    font-size:10px;
+  }
+  .top nav a[href="/"]{
+    display:none;
+  }
+  .portal-mobile{
+    display:block !important;
+    color:#ff9b00;
+    font-size:11px;
+    text-decoration:none;
+  }
+}
 </style>
 </head>
 <body>
   <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio">CARLES <b>ALMANSA</b></a>
+<a class="portal-mobile" href="/" style="display:none;">← Inicio</a>
     <nav>
       <a href="#el-libro">El libro</a>
       <a href="#autor">El autor</a>
