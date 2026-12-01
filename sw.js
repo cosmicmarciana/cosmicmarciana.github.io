@@ -1,5 +1,5 @@
 /* sw.js - Cosmic Marciana PWA */
-const VERSION = "cm-v1";
+const VERSION = "cm-v2";
 const STATIC_CACHE = `${VERSION}-static`;
 const RUNTIME_CACHE = `${VERSION}-runtime`;
 
@@ -7,6 +7,8 @@ const RUNTIME_CACHE = `${VERSION}-runtime`;
 const PRECACHE_URLS = [
   "./",
   "./index.html",
+  "./musica/",
+  "./musica/index.html",
   "./bosque.html",
   "./player.html",
   "./site.webmanifest",
